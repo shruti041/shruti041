@@ -6,8 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:sshrutii.2019@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/shruti-27a54a3b3/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://shruti-portfolio-tawny.vercel.app/?lens=ai"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="mailto:sshrutii.2019@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/shruti-27a54a3b3/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 </p>
 
 ---
@@ -17,6 +18,8 @@
 I'm a recent B.Tech graduate in Artificial Intelligence and Machine Learning who enjoys taking a model all the way from messy raw data to something people can actually use. That means cleaning data, engineering features, training and comparing models, and then shipping them as live apps.
 
 Lately I've been focused on **RAG and LLM applications** that stay grounded in their source documents and say "not found" instead of guessing. I like building things that are practical, explainable, and accessible, which is why DocBot supports voice input and answers in both English and Hindi.
+
+🌐 **See all my work on my portfolio: [shruti-portfolio-tawny.vercel.app](https://shruti-portfolio-tawny.vercel.app/?lens=ai)**. It has an AI assistant you can ask about my experience.
 
 ---
 
@@ -72,6 +75,7 @@ Predicts which employees are likely to leave, so HR can step in early. Upload HR
 - 🔭 Building RAG and LLM applications with LangChain and the Gemini API
 - 🌱 Strengthening my skills in NLP, deep learning, and model deployment
 - 💬 Happy to chat about RAG, ML pipelines, or shipping models as Streamlit apps
+- 🌐 Portfolio: **[shruti-portfolio-tawny.vercel.app](https://shruti-portfolio-tawny.vercel.app/?lens=ai)**
 - 📫 Reach me at **sshrutii.2019@gmail.com**
 
 <p align="center"><i>Open to collaborate on AI/ML projects. Feel free to reach out!</i></p>
